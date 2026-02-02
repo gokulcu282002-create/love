@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Love Calculator 💘</title>
+</head>
+<body style="text-align:center;font-family:Arial;margin-top:80px;">
+  <h1>❤️ Love Calculator ❤️</h1>
+
+  <input id="name1" placeholder="Your Name"><br><br>
+  <input id="name2" placeholder="Their Name"><br><br>
+
+  <button onclick="calcLove()">Calculate 💕</button>
+
+  <h2 id="result"></h2>
+
+  <script>
+    function calcLove() {
+      let love = Math.floor(Math.random() * 21) + 80;
+      document.getElementById("result").innerHTML =
+        "Your Love Score: " + love + "% 💖";
+    }
+  </script>
+</body>
+</html>
